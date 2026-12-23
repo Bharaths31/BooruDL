@@ -210,9 +210,9 @@
     "semantic_hash": ""
   },
   "src/ui/search.rs": {
-    "mtime": 1798017738.8835795,
-    "seen": 1798018392.3621204,
-    "ast_hash": "abed2d794480d422d1f64df84fca433f",
+    "mtime": 1798026367.493129,
+    "seen": 1798026572.1262014,
+    "ast_hash": "d62f9a91d509f3eef963d98fcd20091f",
     "semantic_hash": ""
   },
   "src/ui/settings.rs": {

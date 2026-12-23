@@ -159,6 +159,8 @@ impl BooruApp {
         let config = &self.config;
         let mut submit = false;
         let mut accept: Option<String> = None;
+        let mut edit_id = None;
+        let mut clear_suggestions = false;
         ui.horizontal(|ui| {
             let s = &mut self.search;
             egui::ComboBox::from_id_salt("site")
@@ -198,6 +200,7 @@ impl BooruApp {
             if edit.changed() {
                 s.edited_at = Some(Instant::now());
             }
+            edit_id = Some(edit.id);
             if edit.has_focus() && ui.input(|i| i.key_pressed(egui::Key::Tab)) {
                 if let Some(first) = s.suggestions.first() {
                     accept = Some(first.name.clone());
@@ -207,9 +210,9 @@ impl BooruApp {
             if edit.lost_focus() && ui.input(|i| i.key_pressed(egui::Key::Enter)) {
                 submit = true;
             }
-            if edit.has_focus() && !s.suggestions.is_empty() {
+            if !s.suggestions.is_empty() {
                 let below = edit.rect.left_bottom() + egui::vec2(0.0, 2.0);
-                egui::Area::new(egui::Id::new("suggestions"))
+                let area = egui::Area::new(egui::Id::new("suggestions"))
                     .order(egui::Order::Foreground)
                     .fixed_pos(below)
                     .show(ui.ctx(), |ui| {
@@ -223,6 +226,22 @@ impl BooruApp {
                             }
                         });
                     });
+                // Keep the popup open while the pointer is pressed inside it:
+                // egui surrenders the text field's focus on that press, which
+                // used to hide the popup before the click was released.
+                let pressed = ui.input(|i| {
+                    i.pointer
+                        .any_pressed()
+                        .then(|| i.pointer.interact_pos())
+                        .flatten()
+                });
+                if let Some(pos) = pressed {
+                    let inside_popup = area.response.rect.contains(pos);
+                    let inside_edit = edit.rect.contains(pos);
+                    if !inside_popup && !inside_edit && accept.is_none() {
+                        clear_suggestions = true;
+                    }
+                }
             }
 
             ui.label("Page");
@@ -234,8 +253,14 @@ impl BooruApp {
                 ui.spinner();
             }
         });
+        if clear_suggestions {
+            self.search.suggestions.clear();
+        }
         if let Some(name) = accept {
             self.search.accept_suggestion(&name);
+            if let Some(id) = edit_id {
+                ui.memory_mut(|m| m.request_focus(id));
+            }
         }
         if submit {
             self.search.page = self.search.page.max(1);
@@ -608,4 +633,87 @@ fn post_tooltip(ui: &mut egui::Ui, post: &Post) {
         ui.label(RichText::new(text).weak());
     }
     ui.label(RichText::new("Click to select").weak().italics());
+}
+
+#[cfg(test)]
+mod click_tests {
+    use super::*;
+    use booru_dl::core::providers::TagCategory;
+    use eframe::egui::{self, Event, Modifiers, PointerButton, RawInput};
+
+    fn run_frame(ctx: &egui::Context, app: &mut BooruApp, events: Vec<Event>) {
+        let input = RawInput {
+            screen_rect: Some(egui::Rect::from_min_size(
+                egui::Pos2::ZERO,
+                egui::vec2(1000.0, 700.0),
+            )),
+            events,
+            ..Default::default()
+        };
+        let _ = ctx.run(input, |ctx| {
+            egui::CentralPanel::default().show(ctx, |ui| app.search_tab(ui));
+        });
+    }
+
+    fn pointer(pos: egui::Pos2, pressed: bool) -> Vec<Event> {
+        vec![Event::PointerButton {
+            pos,
+            button: PointerButton::Primary,
+            pressed,
+            modifiers: Modifiers::NONE,
+        }]
+    }
+
+    #[test]
+    fn clicking_suggestion_replaces_word() {
+        let (tx, _cmd_rx) = tokio::sync::mpsc::unbounded_channel();
+        let (_reply_tx, rx) = tokio::sync::mpsc::unbounded_channel();
+        let mut app = BooruApp::new(tx, rx, Config::default(), None);
+        app.search.tags = "cat".into();
+        app.search.suggestions = vec![TagSuggestion {
+            name: "catgirl".into(),
+            post_count: 5,
+            category: TagCategory::General,
+        }];
+        app.search.suggested_for = "cat".into();
+
+        let ctx = egui::Context::default();
+        run_frame(&ctx, &mut app, vec![]);
+        run_frame(&ctx, &mut app, vec![]);
+        let rect = ctx
+            .memory(|m| m.area_rect(egui::Id::new("suggestions")))
+            .expect("popup rect");
+        // Aim at the suggestion label, which does not span the whole popup.
+        let pos = rect.left_top() + egui::vec2(12.0, 12.0);
+        run_frame(&ctx, &mut app, vec![Event::PointerMoved(pos)]);
+        run_frame(&ctx, &mut app, pointer(pos, true));
+        run_frame(&ctx, &mut app, pointer(pos, false));
+
+        assert_eq!(app.search.tags, "catgirl ");
+        assert!(app.search.suggestions.is_empty());
+    }
+
+    #[test]
+    fn clicking_outside_closes_popup() {
+        let (tx, _cmd_rx) = tokio::sync::mpsc::unbounded_channel();
+        let (_reply_tx, rx) = tokio::sync::mpsc::unbounded_channel();
+        let mut app = BooruApp::new(tx, rx, Config::default(), None);
+        app.search.tags = "cat".into();
+        app.search.suggestions = vec![TagSuggestion {
+            name: "catgirl".into(),
+            post_count: 5,
+            category: TagCategory::General,
+        }];
+        app.search.suggested_for = "cat".into();
+
+        let ctx = egui::Context::default();
+        run_frame(&ctx, &mut app, vec![]);
+        run_frame(&ctx, &mut app, vec![]);
+        let pos = egui::pos2(900.0, 650.0);
+        run_frame(&ctx, &mut app, vec![Event::PointerMoved(pos)]);
+        run_frame(&ctx, &mut app, pointer(pos, true));
+
+        assert_eq!(app.search.tags, "cat");
+        assert!(app.search.suggestions.is_empty());
+    }
 }

@@ -241,7 +241,7 @@
       "file_type": "code",
       "norm_label": "app",
       "source_file": "src/main.rs",
-      "source_location": "L84"
+      "source_location": "L97"
     },
     {
       "id": "src_core_filter_blacklist",
@@ -3533,7 +3533,7 @@
       "file_type": "code",
       "norm_label": ".enqueue()",
       "source_file": "src/main.rs",
-      "source_location": "L174"
+      "source_location": "L190"
     },
     {
       "id": "src_main_app_load",
@@ -3544,7 +3544,7 @@
       "file_type": "code",
       "norm_label": ".load()",
       "source_file": "src/main.rs",
-      "source_location": "L93"
+      "source_location": "L106"
     },
     {
       "id": "src_main_app_provider",
@@ -3555,7 +3555,7 @@
       "file_type": "code",
       "norm_label": ".provider()",
       "source_file": "src/main.rs",
-      "source_location": "L121"
+      "source_location": "L134"
     },
     {
       "id": "src_main_app_run_to_idle",
@@ -3566,7 +3566,7 @@
       "file_type": "code",
       "norm_label": ".run_to_idle()",
       "source_file": "src/main.rs",
-      "source_location": "L145"
+      "source_location": "L158"
     },
     {
       "id": "src_main_get",
@@ -3577,7 +3577,7 @@
       "file_type": "code",
       "norm_label": "get()",
       "source_file": "src/main.rs",
-      "source_location": "L224"
+      "source_location": "L240"
     },
     {
       "id": "src_main_human_bytes",
@@ -3588,7 +3588,7 @@
       "file_type": "code",
       "norm_label": "human_bytes()",
       "source_file": "src/main.rs",
-      "source_location": "L445"
+      "source_location": "L461"
     },
     {
       "id": "src_main_import",
@@ -3599,7 +3599,7 @@
       "file_type": "code",
       "norm_label": "import()",
       "source_file": "src/main.rs",
-      "source_location": "L279"
+      "source_location": "L295"
     },
     {
       "id": "src_main_main",
@@ -3610,7 +3610,7 @@
       "file_type": "code",
       "norm_label": "main()",
       "source_file": "src/main.rs",
-      "source_location": "L53"
+      "source_location": "L66"
     },
     {
       "id": "src_main_resume",
@@ -3621,7 +3621,7 @@
       "file_type": "code",
       "norm_label": "resume()",
       "source_file": "src/main.rs",
-      "source_location": "L420"
+      "source_location": "L436"
     },
     {
       "id": "src_main_rs_arc",
@@ -3720,7 +3720,7 @@
       "file_type": "code",
       "norm_label": "run()",
       "source_file": "src/main.rs",
-      "source_location": "L186"
+      "source_location": "L202"
     },
     {
       "id": "src_main_scan",
@@ -3731,7 +3731,7 @@
       "file_type": "code",
       "norm_label": "scan()",
       "source_file": "src/main.rs",
-      "source_location": "L427"
+      "source_location": "L443"
     },
     {
       "id": "src_main_show_sites",
@@ -3742,7 +3742,7 @@
       "file_type": "code",
       "norm_label": "show_sites()",
       "source_file": "src/main.rs",
-      "source_location": "L339"
+      "source_location": "L355"
     },
     {
       "id": "src_main_split_site_prefix",
@@ -3753,7 +3753,7 @@
       "file_type": "code",
       "norm_label": "split_site_prefix()",
       "source_file": "src/main.rs",
-      "source_location": "L327"
+      "source_location": "L343"
     },
     {
       "id": "src_main_status",
@@ -3764,7 +3764,7 @@
       "file_type": "code",
       "norm_label": "status()",
       "source_file": "src/main.rs",
-      "source_location": "L204"
+      "source_location": "L220"
     },
     {
       "id": "src_main_usage",
@@ -3775,7 +3775,7 @@
       "file_type": "code",
       "norm_label": "usage",
       "source_file": "src/main.rs",
-      "source_location": "L41"
+      "source_location": "L54"
     },
     {
       "id": "tests_live_safebooru",
@@ -5480,7 +5480,7 @@
       "file_type": "code",
       "norm_label": "status_text()",
       "source_file": "src/main.rs",
-      "source_location": "L411"
+      "source_location": "L427"
     },
     {
       "id": "src_ui_thumbs",
@@ -6525,7 +6525,7 @@
       "file_type": "code",
       "norm_label": ".grid()",
       "source_file": "src/ui/search.rs",
-      "source_location": "L409"
+      "source_location": "L434"
     },
     {
       "id": "src_ui_search_booruapp_paint_card",
@@ -6536,7 +6536,7 @@
       "file_type": "code",
       "norm_label": ".paint_card()",
       "source_file": "src/ui/search.rs",
-      "source_location": "L467"
+      "source_location": "L492"
     },
     {
       "id": "src_ui_search_booruapp_rating_chips",
@@ -6547,7 +6547,7 @@
       "file_type": "code",
       "norm_label": ".rating_chips()",
       "source_file": "src/ui/search.rs",
-      "source_location": "L246"
+      "source_location": "L271"
     },
     {
       "id": "src_ui_search_booruapp_result_actions",
@@ -6558,7 +6558,7 @@
       "file_type": "code",
       "norm_label": ".result_actions()",
       "source_file": "src/ui/search.rs",
-      "source_location": "L296"
+      "source_location": "L321"
     },
     {
       "id": "src_ui_search_booruapp_search_background",
@@ -6569,7 +6569,7 @@
       "file_type": "code",
       "norm_label": ".search_background()",
       "source_file": "src/ui/search.rs",
-      "source_location": "L554"
+      "source_location": "L579"
     },
     {
       "id": "src_ui_search_booruapp_search_bar",
@@ -6613,7 +6613,7 @@
       "file_type": "code",
       "norm_label": "post_tooltip()",
       "source_file": "src/ui/search.rs",
-      "source_location": "L586"
+      "source_location": "L611"
     },
     {
       "id": "src_ui_search_rating_color",
@@ -13252,6 +13252,7 @@
     {
       "id": "part_path",
       "label": "part_path",
+      "_origin": "semantic",
       "community": 1,
       "community_name": "Inner",
       "external": true,
@@ -13263,6 +13264,7 @@
     {
       "id": "extension_from_url",
       "label": "extension_from_url",
+      "_origin": "semantic",
       "community": 10,
       "community_name": "e621.rs",
       "external": true,
@@ -13274,6 +13276,7 @@
     {
       "id": "user_agent",
       "label": "user_agent",
+      "_origin": "semantic",
       "community": 10,
       "community_name": "e621.rs",
       "external": true,
@@ -13285,6 +13288,7 @@
     {
       "id": "matchers",
       "label": "matchers",
+      "_origin": "semantic",
       "community": 11,
       "community_name": "danbooru.rs",
       "external": true,
@@ -13296,6 +13300,7 @@
     {
       "id": "send_for_text",
       "label": "send_for_text",
+      "_origin": "semantic",
       "community": 11,
       "community_name": "danbooru.rs",
       "external": true,
@@ -13307,6 +13312,7 @@
     {
       "id": "wiremock",
       "label": "wiremock",
+      "_origin": "semantic",
       "community": 11,
       "community_name": "danbooru.rs",
       "external": true,
@@ -13318,6 +13324,7 @@
     {
       "id": "build_client",
       "label": "build_client",
+      "_origin": "semantic",
       "community": 12,
       "community_name": "main.rs",
       "external": true,
@@ -13329,6 +13336,7 @@
     {
       "id": "cancellationtoken",
       "label": "cancellationtoken",
+      "_origin": "semantic",
       "community": 12,
       "community_name": "main.rs",
       "external": true,
@@ -13340,6 +13348,7 @@
     {
       "id": "core",
       "label": "core",
+      "_origin": "semantic",
       "community": 12,
       "community_name": "main.rs",
       "external": true,
@@ -13351,6 +13360,7 @@
     {
       "id": "database",
       "label": "database",
+      "_origin": "semantic",
       "community": 12,
       "community_name": "main.rs",
       "external": true,
@@ -13362,6 +13372,7 @@
     {
       "id": "postfilter",
       "label": "postfilter",
+      "_origin": "semantic",
       "community": 12,
       "community_name": "main.rs",
       "external": true,
@@ -13373,6 +13384,7 @@
     {
       "id": "providers",
       "label": "providers",
+      "_origin": "semantic",
       "community": 12,
       "community_name": "main.rs",
       "external": true,
@@ -13384,6 +13396,7 @@
     {
       "id": "ratelimiters",
       "label": "ratelimiters",
+      "_origin": "semantic",
       "community": 12,
       "community_name": "main.rs",
       "external": true,
@@ -13395,6 +13408,7 @@
     {
       "id": "site",
       "label": "site",
+      "_origin": "semantic",
       "community": 12,
       "community_name": "main.rs",
       "external": true,
@@ -13406,6 +13420,7 @@
     {
       "id": "events",
       "label": "events",
+      "_origin": "semantic",
       "community": 15,
       "community_name": "raw.rs",
       "external": true,
@@ -13417,6 +13432,7 @@
     {
       "id": "hashmap",
       "label": "hashmap",
+      "_origin": "semantic",
       "community": 15,
       "community_name": "raw.rs",
       "external": true,
@@ -13428,6 +13444,7 @@
     {
       "id": "quick_xml",
       "label": "quick_xml",
+      "_origin": "semantic",
       "community": 15,
       "community_name": "raw.rs",
       "external": true,
@@ -13439,6 +13456,7 @@
     {
       "id": "header",
       "label": "header",
+      "_origin": "semantic",
       "community": 16,
       "community_name": "http.rs",
       "external": true,
@@ -13450,6 +13468,7 @@
     {
       "id": "reqwest",
       "label": "reqwest",
+      "_origin": "semantic",
       "community": 16,
       "community_name": "http.rs",
       "external": true,
@@ -13461,6 +13480,7 @@
     {
       "id": "directories",
       "label": "directories",
+      "_origin": "semantic",
       "community": 18,
       "community_name": "config.rs",
       "external": true,
@@ -13472,6 +13492,7 @@
     {
       "id": "write",
       "label": "write",
+      "_origin": "semantic",
       "community": 18,
       "community_name": "config.rs",
       "external": true,
@@ -13483,6 +13504,7 @@
     {
       "id": "filtertype",
       "label": "filtertype",
+      "_origin": "semantic",
       "community": 19,
       "community_name": "thumbs.rs",
       "external": true,
@@ -13494,6 +13516,7 @@
     {
       "id": "projectdirs",
       "label": "projectdirs",
+      "_origin": "semantic",
       "community": 19,
       "community_name": "thumbs.rs",
       "external": true,
@@ -13505,6 +13528,7 @@
     {
       "id": "default_template",
       "label": "default_template",
+      "_origin": "semantic",
       "community": 2,
       "community_name": "tests.rs",
       "external": true,
@@ -13516,6 +13540,7 @@
     {
       "id": "downloadedrecord",
       "label": "downloadedrecord",
+      "_origin": "semantic",
       "community": 2,
       "community_name": "tests.rs",
       "external": true,
@@ -13527,6 +13552,7 @@
     {
       "id": "hex",
       "label": "hex",
+      "_origin": "semantic",
       "community": 2,
       "community_name": "tests.rs",
       "external": true,
@@ -13538,6 +13564,7 @@
     {
       "id": "net",
       "label": "net",
+      "_origin": "semantic",
       "community": 2,
       "community_name": "tests.rs",
       "external": true,
@@ -13549,6 +13576,7 @@
     {
       "id": "fs",
       "label": "fs",
+      "_origin": "semantic",
       "community": 20,
       "community_name": "scan.rs",
       "external": true,
@@ -13560,6 +13588,7 @@
     {
       "id": "hashset",
       "label": "hashset",
+      "_origin": "semantic",
       "community": 20,
       "community_name": "scan.rs",
       "external": true,
@@ -13571,6 +13600,7 @@
     {
       "id": "lock",
       "label": "lock",
+      "_origin": "semantic",
       "community": 20,
       "community_name": "scan.rs",
       "external": true,
@@ -13582,6 +13612,7 @@
     {
       "id": "md5_file",
       "label": "md5_file",
+      "_origin": "semantic",
       "community": 20,
       "community_name": "scan.rs",
       "external": true,
@@ -13593,6 +13624,7 @@
     {
       "id": "storage",
       "label": "storage",
+      "_origin": "semantic",
       "community": 20,
       "community_name": "scan.rs",
       "external": true,
@@ -13604,6 +13636,7 @@
     {
       "id": "unix_epoch",
       "label": "unix_epoch",
+      "_origin": "semantic",
       "community": 20,
       "community_name": "scan.rs",
       "external": true,
@@ -13615,6 +13648,7 @@
     {
       "id": "blacklist",
       "label": "blacklist",
+      "_origin": "semantic",
       "community": 22,
       "community_name": "batch.rs",
       "external": true,
@@ -13626,6 +13660,7 @@
     {
       "id": "rating",
       "label": "rating",
+      "_origin": "semantic",
       "community": 22,
       "community_name": "batch.rs",
       "external": true,
@@ -13637,6 +13672,7 @@
     {
       "id": "url",
       "label": "url",
+      "_origin": "semantic",
       "community": 22,
       "community_name": "batch.rs",
       "external": true,
@@ -13648,6 +13684,7 @@
     {
       "id": "atomic",
       "label": "atomic",
+      "_origin": "semantic",
       "community": 23,
       "community_name": "ratelimit.rs",
       "external": true,
@@ -13659,6 +13696,7 @@
     {
       "id": "randomstate",
       "label": "randomstate",
+      "_origin": "semantic",
       "community": 23,
       "community_name": "ratelimit.rs",
       "external": true,
@@ -13670,6 +13708,7 @@
     {
       "id": "time",
       "label": "time",
+      "_origin": "semantic",
       "community": 27,
       "community_name": "Snapshot",
       "external": true,
@@ -13681,6 +13720,7 @@
     {
       "id": "fmt",
       "label": "fmt",
+      "_origin": "semantic",
       "community": 28,
       "community_name": "models.rs",
       "external": true,
@@ -13692,6 +13732,7 @@
     {
       "id": "serde",
       "label": "serde",
+      "_origin": "semantic",
       "community": 28,
       "community_name": "models.rs",
       "external": true,
@@ -13703,6 +13744,7 @@
     {
       "id": "async_trait",
       "label": "async_trait",
+      "_origin": "semantic",
       "community": 29,
       "community_name": "providers/mod.rs",
       "external": true,
@@ -13714,6 +13756,7 @@
     {
       "id": "danbooruprovider",
       "label": "danbooruprovider",
+      "_origin": "semantic",
       "community": 29,
       "community_name": "providers/mod.rs",
       "external": true,
@@ -13725,6 +13768,7 @@
     {
       "id": "e621provider",
       "label": "e621provider",
+      "_origin": "semantic",
       "community": 29,
       "community_name": "providers/mod.rs",
       "external": true,
@@ -13736,6 +13780,7 @@
     {
       "id": "engine",
       "label": "engine",
+      "_origin": "semantic",
       "community": 29,
       "community_name": "providers/mod.rs",
       "external": true,
@@ -13747,6 +13792,7 @@
     {
       "id": "gelboorufamilyprovider",
       "label": "gelboorufamilyprovider",
+      "_origin": "semantic",
       "community": 29,
       "community_name": "providers/mod.rs",
       "external": true,
@@ -13758,6 +13804,7 @@
     {
       "id": "moebooruprovider",
       "label": "moebooruprovider",
+      "_origin": "semantic",
       "community": 29,
       "community_name": "providers/mod.rs",
       "external": true,
@@ -13769,6 +13816,7 @@
     {
       "id": "rule34videoprovider",
       "label": "rule34videoprovider",
+      "_origin": "semantic",
       "community": 29,
       "community_name": "providers/mod.rs",
       "external": true,
@@ -13780,6 +13828,7 @@
     {
       "id": "path",
       "label": "path",
+      "_origin": "semantic",
       "community": 3,
       "community_name": "Post",
       "external": true,
@@ -13791,6 +13840,7 @@
     {
       "id": "scraper",
       "label": "scraper",
+      "_origin": "semantic",
       "community": 3,
       "community_name": "Post",
       "external": true,
@@ -13802,6 +13852,7 @@
     {
       "id": "arc",
       "label": "arc",
+      "_origin": "semantic",
       "community": 35,
       "community_name": "egui",
       "external": true,
@@ -13813,6 +13864,7 @@
     {
       "id": "duration",
       "label": "duration",
+      "_origin": "semantic",
       "community": 35,
       "community_name": "egui",
       "external": true,
@@ -13824,6 +13876,7 @@
     {
       "id": "egui",
       "label": "egui",
+      "_origin": "semantic",
       "community": 35,
       "community_name": "egui",
       "external": true,
@@ -13835,6 +13888,7 @@
     {
       "id": "downloadevent",
       "label": "downloadevent",
+      "_origin": "semantic",
       "community": 36,
       "community_name": "app.rs",
       "external": true,
@@ -13846,6 +13900,7 @@
     {
       "id": "mpsc",
       "label": "mpsc",
+      "_origin": "semantic",
       "community": 36,
       "community_name": "app.rs",
       "external": true,
@@ -13857,6 +13912,7 @@
     {
       "id": "io",
       "label": "io",
+      "_origin": "semantic",
       "community": 4,
       "community_name": "job.rs",
       "external": true,
@@ -13868,6 +13924,7 @@
     {
       "id": "osstring",
       "label": "osstring",
+      "_origin": "semantic",
       "community": 4,
       "community_name": "job.rs",
       "external": true,
@@ -13879,6 +13936,7 @@
     {
       "id": "read",
       "label": "read",
+      "_origin": "semantic",
       "community": 4,
       "community_name": "job.rs",
       "external": true,
@@ -13890,6 +13948,7 @@
     {
       "id": "value",
       "label": "value",
+      "_origin": "semantic",
       "community": 5,
       "community_name": "gelbooru.rs",
       "external": true,
@@ -13901,6 +13960,7 @@
     {
       "id": "booruapp",
       "label": "booruapp",
+      "_origin": "semantic",
       "community": 6,
       "community_name": "settings.rs",
       "external": true,
@@ -13912,6 +13972,7 @@
     {
       "id": "collections",
       "label": "collections",
+      "_origin": "semantic",
       "community": 6,
       "community_name": "settings.rs",
       "external": true,
@@ -13923,6 +13984,7 @@
     {
       "id": "command",
       "label": "command",
+      "_origin": "semantic",
       "community": 6,
       "community_name": "settings.rs",
       "external": true,
@@ -13934,6 +13996,7 @@
     {
       "id": "pathtemplate",
       "label": "pathtemplate",
+      "_origin": "semantic",
       "community": 6,
       "community_name": "settings.rs",
       "external": true,
@@ -13945,6 +14008,7 @@
     {
       "id": "rating_color",
       "label": "rating_color",
+      "_origin": "semantic",
       "community": 6,
       "community_name": "settings.rs",
       "external": true,
@@ -13956,6 +14020,7 @@
     {
       "id": "templatecontext",
       "label": "templatecontext",
+      "_origin": "semantic",
       "community": 6,
       "community_name": "settings.rs",
       "external": true,
@@ -13967,6 +14032,7 @@
     {
       "id": "rusqlite",
       "label": "rusqlite",
+      "_origin": "semantic",
       "community": 7,
       "community_name": "db.rs",
       "external": true,
@@ -13978,6 +14044,7 @@
     {
       "id": "max_name_bytes",
       "label": "max_name_bytes",
+      "_origin": "semantic",
       "community": 8,
       "community_name": "template.rs",
       "external": true,
@@ -13989,6 +14056,7 @@
     {
       "id": "downloader",
       "label": "downloader",
+      "_origin": "semantic",
       "community": 9,
       "community_name": "super",
       "external": true,
@@ -14000,6 +14068,7 @@
     {
       "id": "super",
       "label": "super",
+      "_origin": "semantic",
       "community": 9,
       "community_name": "super",
       "external": true,
@@ -22287,7 +22356,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "src/main.rs",
-      "source_location": "L248",
+      "source_location": "L264",
       "weight": 1.0
     },
     {
@@ -22299,7 +22368,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "src/main.rs",
-      "source_location": "L250",
+      "source_location": "L266",
       "weight": 1.0
     },
     {
@@ -22311,7 +22380,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "src/main.rs",
-      "source_location": "L275",
+      "source_location": "L291",
       "weight": 1.0
     },
     {
@@ -22323,7 +22392,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "src/main.rs",
-      "source_location": "L276",
+      "source_location": "L292",
       "weight": 1.0
     },
     {
@@ -22335,7 +22404,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "src/main.rs",
-      "source_location": "L289",
+      "source_location": "L305",
       "weight": 1.0
     },
     {
@@ -22347,7 +22416,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "src/main.rs",
-      "source_location": "L296",
+      "source_location": "L312",
       "weight": 1.0
     },
     {
@@ -22359,7 +22428,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "src/main.rs",
-      "source_location": "L299",
+      "source_location": "L315",
       "weight": 1.0
     },
     {
@@ -22371,7 +22440,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "src/main.rs",
-      "source_location": "L306",
+      "source_location": "L322",
       "weight": 1.0
     },
     {
@@ -22383,7 +22452,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "src/main.rs",
-      "source_location": "L322",
+      "source_location": "L338",
       "weight": 1.0
     },
     {
@@ -22395,7 +22464,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "src/main.rs",
-      "source_location": "L56",
+      "source_location": "L69",
       "weight": 1.0
     },
     {
@@ -22407,7 +22476,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "src/main.rs",
-      "source_location": "L421",
+      "source_location": "L437",
       "weight": 1.0
     },
     {
@@ -22419,7 +22488,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "src/main.rs",
-      "source_location": "L424",
+      "source_location": "L440",
       "weight": 1.0
     },
     {
@@ -22431,7 +22500,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "src/main.rs",
-      "source_location": "L188",
+      "source_location": "L204",
       "weight": 1.0
     },
     {
@@ -22443,7 +22512,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "src/main.rs",
-      "source_location": "L189",
+      "source_location": "L205",
       "weight": 1.0
     },
     {
@@ -22455,7 +22524,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "src/main.rs",
-      "source_location": "L190",
+      "source_location": "L206",
       "weight": 1.0
     },
     {
@@ -22467,7 +22536,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "src/main.rs",
-      "source_location": "L191",
+      "source_location": "L207",
       "weight": 1.0
     },
     {
@@ -22479,7 +22548,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "src/main.rs",
-      "source_location": "L192",
+      "source_location": "L208",
       "weight": 1.0
     },
     {
@@ -22491,7 +22560,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "src/main.rs",
-      "source_location": "L193",
+      "source_location": "L209",
       "weight": 1.0
     },
     {
@@ -22503,7 +22572,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "src/main.rs",
-      "source_location": "L428",
+      "source_location": "L444",
       "weight": 1.0
     },
     {
@@ -22515,7 +22584,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "src/main.rs",
-      "source_location": "L205",
+      "source_location": "L221",
       "weight": 1.0
     },
     {
@@ -23487,7 +23556,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "src/ui/search.rs",
-      "source_location": "L421",
+      "source_location": "L446",
       "weight": 1.0
     },
     {
@@ -23499,7 +23568,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "src/ui/search.rs",
-      "source_location": "L449",
+      "source_location": "L474",
       "weight": 1.0
     },
     {
@@ -23511,7 +23580,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "src/ui/search.rs",
-      "source_location": "L453",
+      "source_location": "L478",
       "weight": 1.0
     },
     {
@@ -23523,7 +23592,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "src/ui/search.rs",
-      "source_location": "L494",
+      "source_location": "L519",
       "weight": 1.0
     },
     {
@@ -23535,7 +23604,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "src/ui/search.rs",
-      "source_location": "L527",
+      "source_location": "L552",
       "weight": 1.0
     },
     {
@@ -23547,7 +23616,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "src/ui/search.rs",
-      "source_location": "L529",
+      "source_location": "L554",
       "weight": 1.0
     },
     {
@@ -23559,7 +23628,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "src/ui/search.rs",
-      "source_location": "L253",
+      "source_location": "L278",
       "weight": 1.0
     },
     {
@@ -23571,7 +23640,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "src/ui/search.rs",
-      "source_location": "L253",
+      "source_location": "L278",
       "weight": 1.0
     },
     {
@@ -23583,7 +23652,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "src/ui/search.rs",
-      "source_location": "L254",
+      "source_location": "L279",
       "weight": 1.0
     },
     {
@@ -23595,7 +23664,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "src/ui/search.rs",
-      "source_location": "L292",
+      "source_location": "L317",
       "weight": 1.0
     },
     {
@@ -23607,7 +23676,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "src/ui/search.rs",
-      "source_location": "L313",
+      "source_location": "L338",
       "weight": 1.0
     },
     {
@@ -23619,7 +23688,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "src/ui/search.rs",
-      "source_location": "L377",
+      "source_location": "L402",
       "weight": 1.0
     },
     {
@@ -23631,7 +23700,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "src/ui/search.rs",
-      "source_location": "L564",
+      "source_location": "L589",
       "weight": 1.0
     },
     {
@@ -23643,7 +23712,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "src/ui/search.rs",
-      "source_location": "L576",
+      "source_location": "L601",
       "weight": 1.0
     },
     {
@@ -23655,7 +23724,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "src/ui/search.rs",
-      "source_location": "L212",
+      "source_location": "L215",
       "weight": 1.0
     },
     {
@@ -23667,7 +23736,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "src/ui/search.rs",
-      "source_location": "L238",
+      "source_location": "L260",
       "weight": 1.0
     },
     {
@@ -23679,7 +23748,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "src/ui/search.rs",
-      "source_location": "L242",
+      "source_location": "L267",
       "weight": 1.0
     },
     {
@@ -23751,7 +23820,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "src/ui/search.rs",
-      "source_location": "L588",
+      "source_location": "L613",
       "weight": 1.0
     },
     {
@@ -26192,30 +26261,6 @@
     },
     {
       "source": "src_main_app",
-      "target": "src_core_config_config",
-      "relation": "references",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "field",
-      "source_file": "src/main.rs",
-      "source_location": "L85",
-      "weight": 1.0
-    },
-    {
-      "source": "src_main_app",
-      "target": "src_main_rs_client",
-      "relation": "references",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "field",
-      "source_file": "src/main.rs",
-      "source_location": "L86",
-      "weight": 1.0
-    },
-    {
-      "source": "src_main_app",
       "target": "src_core_ratelimit_ratelimiters",
       "relation": "references",
       "_origin": "ast",
@@ -26223,7 +26268,7 @@
       "confidence_score": 1.0,
       "context": "field",
       "source_file": "src/main.rs",
-      "source_location": "L87",
+      "source_location": "L100",
       "weight": 1.0
     },
     {
@@ -26235,7 +26280,7 @@
       "confidence_score": 1.0,
       "context": "field",
       "source_file": "src/main.rs",
-      "source_location": "L88",
+      "source_location": "L101",
       "weight": 1.0
     },
     {
@@ -26247,7 +26292,31 @@
       "confidence_score": 1.0,
       "context": "field",
       "source_file": "src/main.rs",
-      "source_location": "L89",
+      "source_location": "L102",
+      "weight": 1.0
+    },
+    {
+      "source": "src_main_app",
+      "target": "src_core_config_config",
+      "relation": "references",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "field",
+      "source_file": "src/main.rs",
+      "source_location": "L98",
+      "weight": 1.0
+    },
+    {
+      "source": "src_main_app",
+      "target": "src_main_rs_client",
+      "relation": "references",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "field",
+      "source_file": "src/main.rs",
+      "source_location": "L99",
       "weight": 1.0
     },
     {
@@ -30447,7 +30516,7 @@
       "confidence_score": 1.0,
       "context": "generic_arg",
       "source_file": "src/main.rs",
-      "source_location": "L89",
+      "source_location": "L102",
       "weight": 1.0
     },
     {
@@ -30459,7 +30528,7 @@
       "confidence_score": 1.0,
       "context": "generic_arg",
       "source_file": "src/main.rs",
-      "source_location": "L174",
+      "source_location": "L190",
       "weight": 1.0
     },
     {
@@ -30471,7 +30540,7 @@
       "confidence_score": 1.0,
       "context": "generic_arg",
       "source_file": "src/main.rs",
-      "source_location": "L174",
+      "source_location": "L190",
       "weight": 1.0
     },
     {
@@ -30483,7 +30552,7 @@
       "confidence_score": 1.0,
       "context": "generic_arg",
       "source_file": "src/main.rs",
-      "source_location": "L93",
+      "source_location": "L106",
       "weight": 1.0
     },
     {
@@ -30495,7 +30564,7 @@
       "confidence_score": 1.0,
       "context": "generic_arg",
       "source_file": "src/main.rs",
-      "source_location": "L93",
+      "source_location": "L106",
       "weight": 1.0
     },
     {
@@ -30507,7 +30576,7 @@
       "confidence_score": 1.0,
       "context": "generic_arg",
       "source_file": "src/main.rs",
-      "source_location": "L121",
+      "source_location": "L134",
       "weight": 1.0
     },
     {
@@ -30519,7 +30588,7 @@
       "confidence_score": 1.0,
       "context": "generic_arg",
       "source_file": "src/main.rs",
-      "source_location": "L121",
+      "source_location": "L134",
       "weight": 1.0
     },
     {
@@ -34395,7 +34464,7 @@
       "confidence_score": 1.0,
       "context": "import",
       "source_file": "src/main.rs",
-      "source_location": "L22",
+      "source_location": "L35",
       "weight": 1.0
     },
     {
@@ -34407,7 +34476,7 @@
       "confidence_score": 1.0,
       "context": "import",
       "source_file": "src/main.rs",
-      "source_location": "L23",
+      "source_location": "L36",
       "weight": 1.0
     },
     {
@@ -34419,7 +34488,7 @@
       "confidence_score": 1.0,
       "context": "import",
       "source_file": "src/main.rs",
-      "source_location": "L25",
+      "source_location": "L38",
       "weight": 1.0
     },
     {
@@ -34431,7 +34500,7 @@
       "confidence_score": 1.0,
       "context": "import",
       "source_file": "src/main.rs",
-      "source_location": "L28",
+      "source_location": "L41",
       "weight": 1.0
     },
     {
@@ -34443,7 +34512,7 @@
       "confidence_score": 1.0,
       "context": "import",
       "source_file": "src/main.rs",
-      "source_location": "L29",
+      "source_location": "L42",
       "weight": 1.0
     },
     {
@@ -34455,7 +34524,7 @@
       "confidence_score": 1.0,
       "context": "import",
       "source_file": "src/main.rs",
-      "source_location": "L30",
+      "source_location": "L43",
       "weight": 1.0
     },
     {
@@ -34467,7 +34536,7 @@
       "confidence_score": 1.0,
       "context": "import",
       "source_file": "src/main.rs",
-      "source_location": "L31",
+      "source_location": "L44",
       "weight": 1.0
     },
     {
@@ -34479,7 +34548,7 @@
       "confidence_score": 1.0,
       "context": "import",
       "source_file": "src/main.rs",
-      "source_location": "L32",
+      "source_location": "L45",
       "weight": 1.0
     },
     {
@@ -34491,7 +34560,7 @@
       "confidence_score": 1.0,
       "context": "import",
       "source_file": "src/main.rs",
-      "source_location": "L33",
+      "source_location": "L46",
       "weight": 1.0
     },
     {
@@ -34503,7 +34572,7 @@
       "confidence_score": 1.0,
       "context": "import",
       "source_file": "src/main.rs",
-      "source_location": "L34",
+      "source_location": "L47",
       "weight": 1.0
     },
     {
@@ -34515,7 +34584,7 @@
       "confidence_score": 1.0,
       "context": "import",
       "source_file": "src/main.rs",
-      "source_location": "L35",
+      "source_location": "L48",
       "weight": 1.0
     },
     {
@@ -34527,7 +34596,7 @@
       "confidence_score": 1.0,
       "context": "import",
       "source_file": "src/main.rs",
-      "source_location": "L36",
+      "source_location": "L49",
       "weight": 1.0
     },
     {
@@ -34539,7 +34608,7 @@
       "confidence_score": 1.0,
       "context": "import",
       "source_file": "src/main.rs",
-      "source_location": "L37",
+      "source_location": "L50",
       "weight": 1.0
     },
     {
@@ -34551,7 +34620,7 @@
       "confidence_score": 1.0,
       "context": "import",
       "source_file": "src/main.rs",
-      "source_location": "L38",
+      "source_location": "L51",
       "weight": 1.0
     },
     {
@@ -34563,7 +34632,7 @@
       "confidence_score": 1.0,
       "context": "import",
       "source_file": "src/main.rs",
-      "source_location": "L39",
+      "source_location": "L52",
       "weight": 1.0
     },
     {
@@ -38523,7 +38592,7 @@
       "confidence_score": 1.0,
       "context": "parameter_type",
       "source_file": "src/main.rs",
-      "source_location": "L174",
+      "source_location": "L190",
       "weight": 1.0
     },
     {
@@ -38535,7 +38604,7 @@
       "confidence_score": 1.0,
       "context": "parameter_type",
       "source_file": "src/main.rs",
-      "source_location": "L174",
+      "source_location": "L190",
       "weight": 1.0
     },
     {
@@ -38547,7 +38616,7 @@
       "confidence_score": 1.0,
       "context": "parameter_type",
       "source_file": "src/main.rs",
-      "source_location": "L121",
+      "source_location": "L134",
       "weight": 1.0
     },
     {
@@ -38559,7 +38628,7 @@
       "confidence_score": 1.0,
       "context": "parameter_type",
       "source_file": "src/main.rs",
-      "source_location": "L224",
+      "source_location": "L240",
       "weight": 1.0
     },
     {
@@ -38571,7 +38640,7 @@
       "confidence_score": 1.0,
       "context": "parameter_type",
       "source_file": "src/main.rs",
-      "source_location": "L279",
+      "source_location": "L295",
       "weight": 1.0
     },
     {
@@ -38583,7 +38652,7 @@
       "confidence_score": 1.0,
       "context": "parameter_type",
       "source_file": "src/main.rs",
-      "source_location": "L186",
+      "source_location": "L202",
       "weight": 1.0
     },
     {
@@ -38595,7 +38664,7 @@
       "confidence_score": 1.0,
       "context": "parameter_type",
       "source_file": "src/main.rs",
-      "source_location": "L339",
+      "source_location": "L355",
       "weight": 1.0
     },
     {
@@ -38607,7 +38676,7 @@
       "confidence_score": 1.0,
       "context": "parameter_type",
       "source_file": "src/main.rs",
-      "source_location": "L327",
+      "source_location": "L343",
       "weight": 1.0
     },
     {
@@ -38619,7 +38688,7 @@
       "confidence_score": 1.0,
       "context": "parameter_type",
       "source_file": "src/main.rs",
-      "source_location": "L411",
+      "source_location": "L427",
       "weight": 1.0
     },
     {
@@ -39327,7 +39396,7 @@
       "confidence_score": 1.0,
       "context": "parameter_type",
       "source_file": "src/ui/search.rs",
-      "source_location": "L409",
+      "source_location": "L434",
       "weight": 1.0
     },
     {
@@ -39339,7 +39408,7 @@
       "confidence_score": 1.0,
       "context": "parameter_type",
       "source_file": "src/ui/search.rs",
-      "source_location": "L467",
+      "source_location": "L492",
       "weight": 1.0
     },
     {
@@ -39351,7 +39420,7 @@
       "confidence_score": 1.0,
       "context": "parameter_type",
       "source_file": "src/ui/search.rs",
-      "source_location": "L467",
+      "source_location": "L492",
       "weight": 1.0
     },
     {
@@ -39363,7 +39432,7 @@
       "confidence_score": 1.0,
       "context": "parameter_type",
       "source_file": "src/ui/search.rs",
-      "source_location": "L467",
+      "source_location": "L492",
       "weight": 1.0
     },
     {
@@ -39375,7 +39444,7 @@
       "confidence_score": 1.0,
       "context": "parameter_type",
       "source_file": "src/ui/search.rs",
-      "source_location": "L467",
+      "source_location": "L492",
       "weight": 1.0
     },
     {
@@ -39387,7 +39456,7 @@
       "confidence_score": 1.0,
       "context": "parameter_type",
       "source_file": "src/ui/search.rs",
-      "source_location": "L467",
+      "source_location": "L492",
       "weight": 1.0
     },
     {
@@ -39399,7 +39468,7 @@
       "confidence_score": 1.0,
       "context": "parameter_type",
       "source_file": "src/ui/search.rs",
-      "source_location": "L246",
+      "source_location": "L271",
       "weight": 1.0
     },
     {
@@ -39411,7 +39480,7 @@
       "confidence_score": 1.0,
       "context": "parameter_type",
       "source_file": "src/ui/search.rs",
-      "source_location": "L296",
+      "source_location": "L321",
       "weight": 1.0
     },
     {
@@ -39423,7 +39492,7 @@
       "confidence_score": 1.0,
       "context": "parameter_type",
       "source_file": "src/ui/search.rs",
-      "source_location": "L554",
+      "source_location": "L579",
       "weight": 1.0
     },
     {
@@ -39459,7 +39528,7 @@
       "confidence_score": 1.0,
       "context": "parameter_type",
       "source_file": "src/ui/search.rs",
-      "source_location": "L586",
+      "source_location": "L611",
       "weight": 1.0
     },
     {
@@ -39471,7 +39540,7 @@
       "confidence_score": 1.0,
       "context": "parameter_type",
       "source_file": "src/ui/search.rs",
-      "source_location": "L586",
+      "source_location": "L611",
       "weight": 1.0
     },
     {
@@ -43299,7 +43368,7 @@
       "confidence_score": 1.0,
       "context": "return_type",
       "source_file": "src/main.rs",
-      "source_location": "L174",
+      "source_location": "L190",
       "weight": 1.0
     },
     {
@@ -43311,7 +43380,7 @@
       "confidence_score": 1.0,
       "context": "return_type",
       "source_file": "src/main.rs",
-      "source_location": "L93",
+      "source_location": "L106",
       "weight": 1.0
     },
     {
@@ -43323,7 +43392,7 @@
       "confidence_score": 1.0,
       "context": "return_type",
       "source_file": "src/main.rs",
-      "source_location": "L121",
+      "source_location": "L134",
       "weight": 1.0
     },
     {
@@ -43335,7 +43404,7 @@
       "confidence_score": 1.0,
       "context": "return_type",
       "source_file": "src/main.rs",
-      "source_location": "L145",
+      "source_location": "L158",
       "weight": 1.0
     },
     {
@@ -43347,7 +43416,7 @@
       "confidence_score": 1.0,
       "context": "return_type",
       "source_file": "src/main.rs",
-      "source_location": "L224",
+      "source_location": "L240",
       "weight": 1.0
     },
     {
@@ -43359,7 +43428,7 @@
       "confidence_score": 1.0,
       "context": "return_type",
       "source_file": "src/main.rs",
-      "source_location": "L445",
+      "source_location": "L461",
       "weight": 1.0
     },
     {
@@ -43371,7 +43440,7 @@
       "confidence_score": 1.0,
       "context": "return_type",
       "source_file": "src/main.rs",
-      "source_location": "L279",
+      "source_location": "L295",
       "weight": 1.0
     },
     {
@@ -43383,7 +43452,7 @@
       "confidence_score": 1.0,
       "context": "return_type",
       "source_file": "src/main.rs",
-      "source_location": "L53",
+      "source_location": "L66",
       "weight": 1.0
     },
     {
@@ -43395,7 +43464,7 @@
       "confidence_score": 1.0,
       "context": "return_type",
       "source_file": "src/main.rs",
-      "source_location": "L420",
+      "source_location": "L436",
       "weight": 1.0
     },
     {
@@ -43407,7 +43476,7 @@
       "confidence_score": 1.0,
       "context": "return_type",
       "source_file": "src/main.rs",
-      "source_location": "L186",
+      "source_location": "L202",
       "weight": 1.0
     },
     {
@@ -43419,7 +43488,7 @@
       "confidence_score": 1.0,
       "context": "return_type",
       "source_file": "src/main.rs",
-      "source_location": "L427",
+      "source_location": "L443",
       "weight": 1.0
     },
     {
@@ -43431,7 +43500,7 @@
       "confidence_score": 1.0,
       "context": "return_type",
       "source_file": "src/main.rs",
-      "source_location": "L339",
+      "source_location": "L355",
       "weight": 1.0
     },
     {
@@ -43443,7 +43512,7 @@
       "confidence_score": 1.0,
       "context": "return_type",
       "source_file": "src/main.rs",
-      "source_location": "L327",
+      "source_location": "L343",
       "weight": 1.0
     },
     {
@@ -43455,7 +43524,7 @@
       "confidence_score": 1.0,
       "context": "return_type",
       "source_file": "src/main.rs",
-      "source_location": "L204",
+      "source_location": "L220",
       "weight": 1.0
     },
     {
@@ -48467,7 +48536,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/main.rs",
-      "source_location": "L186",
+      "source_location": "L202",
       "weight": 1.0
     },
     {
@@ -48478,7 +48547,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/main.rs",
-      "source_location": "L204",
+      "source_location": "L220",
       "weight": 1.0
     },
     {
@@ -48489,7 +48558,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/main.rs",
-      "source_location": "L224",
+      "source_location": "L240",
       "weight": 1.0
     },
     {
@@ -48500,7 +48569,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/main.rs",
-      "source_location": "L279",
+      "source_location": "L295",
       "weight": 1.0
     },
     {
@@ -48511,7 +48580,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/main.rs",
-      "source_location": "L327",
+      "source_location": "L343",
       "weight": 1.0
     },
     {
@@ -48522,18 +48591,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/main.rs",
-      "source_location": "L339",
-      "weight": 1.0
-    },
-    {
-      "source": "src_main",
-      "target": "src_main_usage",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "src/main.rs",
-      "source_location": "L41",
+      "source_location": "L355",
       "weight": 1.0
     },
     {
@@ -48544,7 +48602,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/main.rs",
-      "source_location": "L411",
+      "source_location": "L427",
       "weight": 1.0
     },
     {
@@ -48555,7 +48613,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/main.rs",
-      "source_location": "L420",
+      "source_location": "L436",
       "weight": 1.0
     },
     {
@@ -48566,7 +48624,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/main.rs",
-      "source_location": "L427",
+      "source_location": "L443",
       "weight": 1.0
     },
     {
@@ -48577,7 +48635,18 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/main.rs",
-      "source_location": "L445",
+      "source_location": "L461",
+      "weight": 1.0
+    },
+    {
+      "source": "src_main",
+      "target": "src_main_usage",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/main.rs",
+      "source_location": "L54",
       "weight": 1.0
     },
     {
@@ -48588,7 +48657,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/main.rs",
-      "source_location": "L53",
+      "source_location": "L66",
       "weight": 1.0
     },
     {
@@ -48599,7 +48668,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/main.rs",
-      "source_location": "L84",
+      "source_location": "L97",
       "weight": 1.0
     },
     {
@@ -49039,7 +49108,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/ui/search.rs",
-      "source_location": "L586",
+      "source_location": "L611",
       "weight": 1.0
     },
     {
@@ -52531,13 +52600,24 @@
     },
     {
       "source": "src_main_app",
+      "target": "src_main_app_load",
+      "relation": "method",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/main.rs",
+      "source_location": "L106",
+      "weight": 1.0
+    },
+    {
+      "source": "src_main_app",
       "target": "src_main_app_provider",
       "relation": "method",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/main.rs",
-      "source_location": "L121",
+      "source_location": "L134",
       "weight": 1.0
     },
     {
@@ -52548,7 +52628,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/main.rs",
-      "source_location": "L145",
+      "source_location": "L158",
       "weight": 1.0
     },
     {
@@ -52559,18 +52639,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/main.rs",
-      "source_location": "L174",
-      "weight": 1.0
-    },
-    {
-      "source": "src_main_app",
-      "target": "src_main_app_load",
-      "relation": "method",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "src/main.rs",
-      "source_location": "L93",
+      "source_location": "L190",
       "weight": 1.0
     },
     {
@@ -53010,7 +53079,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/ui/search.rs",
-      "source_location": "L246",
+      "source_location": "L271",
       "weight": 1.0
     },
     {
@@ -53021,7 +53090,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/ui/search.rs",
-      "source_location": "L296",
+      "source_location": "L321",
       "weight": 1.0
     },
     {
@@ -53032,7 +53101,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/ui/search.rs",
-      "source_location": "L409",
+      "source_location": "L434",
       "weight": 1.0
     },
     {
@@ -53043,7 +53112,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/ui/search.rs",
-      "source_location": "L467",
+      "source_location": "L492",
       "weight": 1.0
     },
     {
@@ -53054,7 +53123,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/ui/search.rs",
-      "source_location": "L554",
+      "source_location": "L579",
       "weight": 1.0
     },
     {
@@ -53856,18 +53925,6 @@
     },
     {
       "source": "src_main_app_load",
-      "target": "src_core_providers_mod_build_provider",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "INFERRED",
-      "confidence_score": 0.85,
-      "context": "call",
-      "source_file": "src/main.rs",
-      "source_location": "L104",
-      "weight": 1.0
-    },
-    {
-      "source": "src_main_app_load",
       "target": "src_core_http_build_client",
       "relation": "calls",
       "_origin": "ast",
@@ -53875,7 +53932,19 @@
       "confidence_score": 0.85,
       "context": "call",
       "source_file": "src/main.rs",
-      "source_location": "L96",
+      "source_location": "L109",
+      "weight": 1.0
+    },
+    {
+      "source": "src_main_app_load",
+      "target": "src_core_providers_mod_build_provider",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "context": "call",
+      "source_file": "src/main.rs",
+      "source_location": "L117",
       "weight": 1.0
     },
     {
@@ -53887,7 +53956,7 @@
       "confidence_score": 0.85,
       "context": "call",
       "source_file": "src/main.rs",
-      "source_location": "L141",
+      "source_location": "L154",
       "weight": 1.0
     },
     {
@@ -53899,7 +53968,7 @@
       "confidence_score": 0.85,
       "context": "call",
       "source_file": "src/main.rs",
-      "source_location": "L256",
+      "source_location": "L272",
       "weight": 1.0
     },
     {
@@ -53911,7 +53980,7 @@
       "confidence_score": 0.85,
       "context": "call",
       "source_file": "src/main.rs",
-      "source_location": "L284",
+      "source_location": "L300",
       "weight": 1.0
     },
     {
@@ -53923,7 +53992,7 @@
       "confidence_score": 0.85,
       "context": "call",
       "source_file": "src/main.rs",
-      "source_location": "L309",
+      "source_location": "L325",
       "weight": 1.0
     },
     {
@@ -54023,5 +54092,6 @@
       "weight": 1.0
     }
   ],
-  "hyperedges": []
+  "hyperedges": [],
+  "built_at_commit": "f1d6b4d585062c85c4b67190c16a6b8ae7087681"
 }

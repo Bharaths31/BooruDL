@@ -12,9 +12,9 @@
     "semantic_hash": ""
   },
   "scripts/build_appimage.sh": {
-    "mtime": 1798016736.855489,
-    "seen": 1798018392.3620036,
-    "ast_hash": "bcc3057a64ad80cb301e9c39da81f196",
+    "mtime": 1798018441.300191,
+    "seen": 1798018545.5978801,
+    "ast_hash": "d4b8cd969a7ed0f4e6566745655df186",
     "semantic_hash": ""
   },
   "src/core/batch.rs": {
@@ -180,9 +180,9 @@
     "semantic_hash": ""
   },
   "src/main.rs": {
-    "mtime": 1798015260.9562457,
-    "seen": 1798018392.362106,
-    "ast_hash": "9b60a02062f8ab96013bc20fa8d935d4",
+    "mtime": 1798018510.4767928,
+    "seen": 1798018545.5980005,
+    "ast_hash": "bc818386d523a235a5f99e2aee723460",
     "semantic_hash": ""
   },
   "src/ui/app.rs": {
@@ -210,9 +210,9 @@
     "semantic_hash": ""
   },
   "src/ui/search.rs": {
-    "mtime": 1798017738.8835795,
-    "seen": 1798018392.3621204,
-    "ast_hash": "abed2d794480d422d1f64df84fca433f",
+    "mtime": 1798024576.5186534,
+    "seen": 1798024605.2493746,
+    "ast_hash": "201b9b13b85b4f7cdb532597ec31910a",
     "semantic_hash": ""
   },
   "src/ui/settings.rs": {

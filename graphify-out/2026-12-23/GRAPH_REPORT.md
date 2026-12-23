@@ -1,7 +1,7 @@
 # Graph Report - R-Nsfw  (2026-12-23)
 
 ## Corpus Check
-- 42 files · ~41,382 words
+- 42 files · ~41,546 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 5 file(s) not represented in the graph (top: .toml 2, (none) 2, .desktop 1)
 
@@ -9,6 +9,11 @@
 - 1260 nodes · 3405 edges · 43 communities (40 shown, 3 thin omitted)
 - Extraction: 98% EXTRACTED · 2% INFERRED · 0% AMBIGUOUS · INFERRED: 63 edges (avg confidence: 0.85)
 - Token cost: 0 input · 0 output
+
+## Graph Freshness
+- Built from commit: `f1d6b4d5`
+- Run `git rev-parse HEAD` and compare to check if the graph is stale.
+- Run `graphify update .` after code changes (no API cost).
 
 ## Community Hubs (Navigation)
 - backend.rs
@@ -253,11 +258,11 @@ Nodes (4): AppRun script, APPDIR, PATH, XDG_DATA_DIRS
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `Site` connect `Site` to `backend.rs`, `Inner`, `Post`, `job.rs`, `gelbooru.rs`, `settings.rs`, `db.rs`, `e621.rs`, `danbooru.rs`, `main.rs`, `filter.rs`, `moebooru.rs`, `http.rs`, `config.rs`, `thumbs.rs`, `ratelimit.rs`, `.as_str`, `search.rs`, `models.rs`, `providers/mod.rs`, `DownloadStatus`, `BooruProvider`, `FakeProvider`, `TokenBucket`, `parse_batch_text`?**
-  _High betweenness centrality (0.195) - this node is a cross-community bridge._
+  _High betweenness centrality (0.199) - this node is a cross-community bridge._
 - **Why does `Post` connect `Post` to `backend.rs`, `Inner`, `job.rs`, `gelbooru.rs`, `settings.rs`, `db.rs`, `template.rs`, `e621.rs`, `danbooru.rs`, `main.rs`, `filter.rs`, `moebooru.rs`, `Site`, `.paint_card`, `batch.rs`, `models.rs`, `DownloadStatus`, `BooruProvider`, `FakeProvider`?**
   _High betweenness centrality (0.116) - this node is a cross-community bridge._
 - **Why does `Config` connect `Site` to `backend.rs`, `Inner`, `TokenBucket`, `app.rs`, `settings.rs`, `template.rs`, `super`, `main.rs`, `filter.rs`, `http.rs`, `config.rs`, `.paint_card`, `ratelimit.rs`, `.load`, `search.rs`, `models.rs`, `providers/mod.rs`, `DownloadStatus`?**
-  _High betweenness centrality (0.111) - this node is a cross-community bridge._
+  _High betweenness centrality (0.109) - this node is a cross-community bridge._
 - **What connects `booru-dl`, `build_appimage.sh script`, `SOURCE_DATE_EPOCH` to the rest of the system?**
   _65 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `backend.rs` be split into smaller, more focused modules?**
