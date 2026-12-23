@@ -449,6 +449,7 @@ impl BooruApp {
         }
         let blur_nsfw = self.config.blur_nsfw_thumbnails;
         let mut wanted: Vec<(ThumbKey, String)> = Vec::new();
+        let mut open_preview: Option<(Post, ThumbKey, String, bool)> = None;
         egui::ScrollArea::vertical()
             .auto_shrink([false, false])
             .show(ui, |ui| {
@@ -472,14 +473,23 @@ impl BooruApp {
                         }
                         let selected = self.search.selected.contains(&post.id);
                         self.paint_card(ui, rect, post, &key, selected, &response);
-                        if response.clicked() && !self.search.selected.remove(&post.id) {
+                        if response.double_clicked() {
+                            if let Some(url) = &post.preview_url {
+                                open_preview =
+                                    Some((post.clone(), key, url.clone(), key.blurred));
+                            }
+                        } else if response.clicked() && !self.search.selected.remove(&post.id) {
                             self.search.selected.insert(post.id);
                         }
-                        response.on_hover_ui(|ui| post_tooltip(ui, post));
+                        response.on_hover_text("Double-click for a larger preview")
+                            .on_hover_ui(|ui| post_tooltip(ui, post));
                     }
                 });
             });
         self.search.results = Some(results);
+        if let Some((post, key, url, blur)) = open_preview {
+            self.open_preview(&post, key, url, blur);
+        }
         for (key, url) in wanted {
             self.send(Command::Thumbnail {
                 key,

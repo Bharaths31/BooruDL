@@ -6,6 +6,7 @@ use std::time::{Duration, Instant};
 
 use booru_dl::core::config::Config;
 use booru_dl::core::downloader::DownloadEvent;
+use booru_dl::core::models::Post;
 use eframe::egui;
 use tokio::sync::mpsc::{UnboundedReceiver, UnboundedSender};
 
@@ -36,6 +37,14 @@ pub enum Thumb {
     Failed,
 }
 
+/// The double-click preview: the post, its key and the loaded image.
+pub struct PreviewState {
+    pub key: ThumbKey,
+    pub post: Post,
+    pub image: Option<egui::TextureHandle>,
+    pub loading: bool,
+}
+
 pub struct BooruApp {
     tx: UnboundedSender<Command>,
     rx: UnboundedReceiver<Reply>,
@@ -46,6 +55,7 @@ pub struct BooruApp {
     pub queue: QueueState,
     pub settings: SettingsState,
     pub thumbs: HashMap<ThumbKey, Thumb>,
+    pub preview: Option<PreviewState>,
     notices: Vec<(Level, String, Instant)>,
     next_request: u64,
     snapshot: Option<Snapshot>,
@@ -67,6 +77,7 @@ impl BooruApp {
             settings: SettingsState::new(&config),
             config,
             thumbs: HashMap::new(),
+            preview: None,
             notices: Vec::new(),
             next_request: 0,
             snapshot: Snapshot::from_env(),
@@ -116,6 +127,20 @@ impl BooruApp {
             match reply {
                 Reply::Search { request, result } => self.search.on_results(request, result),
                 Reply::Suggestions { request, items } => self.search.on_suggestions(request, items),
+                Reply::Preview { key, image } => {
+                    if let Some(preview) = &mut self.preview
+                        && preview.key == key
+                    {
+                        preview.loading = false;
+                        preview.image = image.map(|image| {
+                            ctx.load_texture(
+                                format!("preview-{}-{}", key.site, key.id),
+                                image,
+                                egui::TextureOptions::LINEAR,
+                            )
+                        });
+                    }
+                }
                 Reply::Thumbnail { key, image } => {
                     let thumb = match image {
                         Some(image) => Thumb::Ready(ctx.load_texture(
@@ -157,6 +182,65 @@ impl BooruApp {
                     self.settings.draft.base_dir = path;
                 }
             }
+        }
+    }
+
+    /// Opens the large view for `post`, fetching a bigger copy of its preview.
+    pub fn open_preview(&mut self, post: &Post, key: ThumbKey, url: String, blur: bool) {
+        self.preview = Some(PreviewState {
+            key,
+            post: post.clone(),
+            image: None,
+            loading: true,
+        });
+        self.send(Command::Preview { key, url, blur });
+    }
+
+    /// Draws the double-click preview window; Esc or the close button closes it.
+    fn preview_modal(&mut self, ctx: &egui::Context) {
+        let Some(preview) = &mut self.preview else {
+            return;
+        };
+        let mut open = true;
+        let title = format!(
+            "{} · #{}",
+            self.config.display_name(preview.post.source_site),
+            preview.post.id
+        );
+        egui::Window::new(title)
+            .id(egui::Id::new("post_preview"))
+            .anchor(egui::Align2::CENTER_CENTER, [0.0, 0.0])
+            .collapsible(false)
+            .resizable(false)
+            .order(egui::Order::Foreground)
+            .open(&mut open)
+            .show(ctx, |ui| {
+                if let Some(texture) = &preview.image {
+                    let max = (ctx.content_rect().size() - egui::vec2(80.0, 140.0)).max(egui::Vec2::splat(64.0));
+                    let size = texture.size_vec2();
+                    let scale = (max.x / size.x).min(max.y / size.y).min(4.0);
+                    ui.add(egui::Image::new(texture).fit_to_exact_size(size * scale));
+                } else if preview.loading {
+                    ui.horizontal(|ui| {
+                        ui.spinner();
+                        ui.label("Loading preview…");
+                    });
+                } else {
+                    ui.label(egui::RichText::new("Preview could not be loaded.").weak());
+                }
+                ui.separator();
+                ui.horizontal(|ui| {
+                    ui.label(format!("{} · {}", preview.post.width, preview.post.height));
+                    if ui.button("Close").clicked() {
+                        open = false;
+                    }
+                });
+            });
+        if ctx.input(|i| i.key_pressed(egui::Key::Escape)) {
+            open = false;
+        }
+        if !open {
+            self.preview = None;
         }
     }
 
@@ -256,6 +340,7 @@ impl eframe::App for BooruApp {
             Tab::Settings => self.settings_tab(ui),
         });
 
+        self.preview_modal(ctx);
         self.search_background(ctx);
         self.queue_background(ctx);
     }

@@ -227,11 +227,28 @@ impl Rule34VideoProvider {
     }
 
     async fn video_page(&self, url: &str) -> Result<VideoPage> {
-        let html = self.get(url).await?;
-        parse_video_page(&html).map_err(|message| Error::Parse {
-            site: SITE,
-            message,
-        })
+        self.video_page_opt(url)
+            .await?
+            .ok_or_else(|| Error::Parse {
+                site: SITE,
+                message: format!("video not found: {url}"),
+            })
+    }
+
+    /// Like [`Self::video_page`], but a 404 means the video was removed and
+    /// gives `None` instead of an error.
+    async fn video_page_opt(&self, url: &str) -> Result<Option<VideoPage>> {
+        let html = match self.get(url).await {
+            Ok(html) => html,
+            Err(Error::Api { status: 404, .. }) => return Ok(None),
+            Err(e) => return Err(e),
+        };
+        parse_video_page(&html)
+            .map(Some)
+            .map_err(|message| Error::Parse {
+                site: SITE,
+                message,
+            })
     }
 
     fn post_from_page(&self, url: &str, page: &VideoPage) -> Option<Post> {
@@ -294,7 +311,13 @@ impl BooruProvider for Rule34VideoProvider {
                 } else {
                     path
                 };
-                let html = self.get(&self.absolute(&path)).await?;
+                // A missing tag, category or artist page is the site's 404;
+                // treat it as a search with no results.
+                let html = match self.get(&self.absolute(&path)).await {
+                    Ok(html) => html,
+                    Err(Error::Api { status: 404, .. }) => return Ok(Vec::new()),
+                    Err(e) => return Err(e),
+                };
                 Ok(parse_listing(&html)
                     .map_err(|message| Error::Parse {
                         site: SITE,
@@ -318,8 +341,11 @@ impl BooruProvider for Rule34VideoProvider {
             let Some(url) = self.page_url(post) else {
                 continue;
             };
-            let page = self.video_page(&url).await?;
-            page.fill(post);
+            // A video removed since the listing was fetched is skipped, not
+            // fatal for the rest of the batch.
+            if let Some(page) = self.video_page_opt(&url).await? {
+                page.fill(post);
+            }
         }
         Ok(())
     }

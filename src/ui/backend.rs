@@ -49,6 +49,12 @@ pub enum Command {
         url: String,
         blur: bool,
     },
+    /// Full-size preview for the double-click view.
+    Preview {
+        key: ThumbKey,
+        url: String,
+        blur: bool,
+    },
     /// Queue these posts (all from one site) after resolving their tags.
     QueuePosts {
         site: Site,
@@ -106,6 +112,10 @@ pub enum Reply {
         items: Vec<TagSuggestion>,
     },
     Thumbnail {
+        key: ThumbKey,
+        image: Option<egui::ColorImage>,
+    },
+    Preview {
         key: ThumbKey,
         image: Option<egui::ColorImage>,
     },
@@ -322,6 +332,11 @@ impl Backend {
                 self.out.send(Reply::Thumbnail { key, image });
                 Ok(())
             }
+            Command::Preview { key, url, blur } => {
+                let image = self.preview(&key, &url, blur).await;
+                self.out.send(Reply::Preview { key, image });
+                Ok(())
+            }
             Command::QueuePosts { site, posts, query } => {
                 self.queue_posts(site, posts, query).await
             }
@@ -407,13 +422,25 @@ impl Backend {
     }
 
     async fn thumbnail(&self, key: &ThumbKey, url: &str, blur: bool) -> Option<egui::ColorImage> {
-        let _slot = self.thumb_slots.acquire().await.ok()?;
-        let client = self.services().client.clone();
-        let bytes = thumbs::load(&client, self.thumb_dir.as_deref(), key, url).await?;
+        let bytes = self.preview_bytes(key, url).await?;
         tokio::task::spawn_blocking(move || thumbs::decode(&bytes, blur))
             .await
             .ok()
             .flatten()
+    }
+
+    async fn preview(&self, key: &ThumbKey, url: &str, blur: bool) -> Option<egui::ColorImage> {
+        let bytes = self.preview_bytes(key, url).await?;
+        tokio::task::spawn_blocking(move || thumbs::decode_preview(&bytes, blur))
+            .await
+            .ok()
+            .flatten()
+    }
+
+    async fn preview_bytes(&self, key: &ThumbKey, url: &str) -> Option<Vec<u8>> {
+        let _slot = self.thumb_slots.acquire().await.ok()?;
+        let client = self.services().client.clone();
+        thumbs::load(&client, self.thumb_dir.as_deref(), key, url).await
     }
 
     async fn queue_posts(&self, site: Site, posts: Vec<Post>, query: Option<String>) -> Result<()> {

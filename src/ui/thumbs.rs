@@ -12,6 +12,8 @@ use image::imageops::FilterType;
 
 /// Longest side of a grid thumbnail, in pixels.
 pub const THUMB_SIZE: u32 = 256;
+/// Longest side of the large preview opened by double-clicking a card.
+pub const PREVIEW_SIZE: u32 = 1600;
 /// Largest preview file accepted.
 const MAX_PREVIEW_BYTES: usize = 8 * 1024 * 1024;
 
@@ -81,8 +83,17 @@ async fn save(path: &Path, bytes: &[u8]) -> std::io::Result<()> {
 /// Decodes and shrinks a preview. `blur` makes it unrecognizable: it is
 /// scaled down to a few pixels and back up.
 pub fn decode(bytes: &[u8], blur: bool) -> Option<egui::ColorImage> {
+    decode_within(bytes, blur, THUMB_SIZE)
+}
+
+/// Decodes a preview kept large for the full-window view.
+pub fn decode_preview(bytes: &[u8], blur: bool) -> Option<egui::ColorImage> {
+    decode_within(bytes, blur, PREVIEW_SIZE)
+}
+
+fn decode_within(bytes: &[u8], blur: bool, max_side: u32) -> Option<egui::ColorImage> {
     let image = image::load_from_memory(bytes).ok()?;
-    let mut image = image.thumbnail(THUMB_SIZE, THUMB_SIZE);
+    let mut image = image.thumbnail(max_side, max_side);
     if blur {
         let (w, h) = (image.width(), image.height());
         image = image
@@ -120,6 +131,15 @@ mod tests {
         let image = decode(&png(1024, 512), false).unwrap();
         assert_eq!(image.size, [256, 128]);
         assert!(decode(b"not an image", false).is_none());
+    }
+
+    #[test]
+    fn preview_keeps_more_detail_than_grid_thumb() {
+        let bytes = png(1024, 512);
+        let thumb = decode(&bytes, false).unwrap();
+        let preview = decode_preview(&bytes, false).unwrap();
+        assert_eq!(thumb.size, [256, 128]);
+        assert_eq!(preview.size, [1024, 512]);
     }
 
     #[test]
