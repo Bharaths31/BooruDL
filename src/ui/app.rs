@@ -202,6 +202,7 @@ impl BooruApp {
             return;
         };
         let mut open = true;
+        let mut close = false;
         let title = format!(
             "{} · #{}",
             self.config.display_name(preview.post.source_site),
@@ -216,7 +217,7 @@ impl BooruApp {
             .open(&mut open)
             .show(ctx, |ui| {
                 if let Some(texture) = &preview.image {
-                    let max = (ctx.content_rect().size() - egui::vec2(80.0, 140.0)).max(egui::Vec2::splat(64.0));
+                    let max = (ctx.screen_rect().size() - egui::vec2(80.0, 140.0)).max(egui::Vec2::splat(64.0));
                     let size = texture.size_vec2();
                     let scale = (max.x / size.x).min(max.y / size.y).min(4.0);
                     ui.add(egui::Image::new(texture).fit_to_exact_size(size * scale));
@@ -230,16 +231,19 @@ impl BooruApp {
                 }
                 ui.separator();
                 ui.horizontal(|ui| {
-                    ui.label(format!("{} · {}", preview.post.width, preview.post.height));
-                    if ui.button("Close").clicked() {
-                        open = false;
+                    if preview.post.width > 0 || preview.post.height > 0 {
+                        ui.label(format!("{} × {}", preview.post.width, preview.post.height));
                     }
+                    if ui.button("Close").clicked() {
+                        close = true;
+                    }
+                    ui.label(
+                        egui::RichText::new("Double-click a card to preview · Esc closes")
+                            .weak(),
+                    );
                 });
             });
-        if ctx.input(|i| i.key_pressed(egui::Key::Escape)) {
-            open = false;
-        }
-        if !open {
+        if close || !open || ctx.input(|i| i.key_pressed(egui::Key::Escape)) {
             self.preview = None;
         }
     }

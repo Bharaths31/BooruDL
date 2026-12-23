@@ -132,9 +132,9 @@
     "semantic_hash": ""
   },
   "src/core/providers/rule34video.rs": {
-    "mtime": 1798007259.4777956,
-    "seen": 1798018392.362083,
-    "ast_hash": "558e7401447156a2bc7572a59931f3f0",
+    "mtime": 1798029059.7029757,
+    "seen": 1798029348.723168,
+    "ast_hash": "89329f85155edea2ddb78cde615edd6e",
     "semantic_hash": ""
   },
   "src/core/ratelimit.rs": {
@@ -186,15 +186,15 @@
     "semantic_hash": ""
   },
   "src/ui/app.rs": {
-    "mtime": 1798015553.7413812,
-    "seen": 1798018392.3621087,
-    "ast_hash": "c8b26354722b89be5d5c15207545856a",
+    "mtime": 1798029043.390836,
+    "seen": 1798029348.7232034,
+    "ast_hash": "dfd6a7f0afb31c01b12b7d7b398c7e01",
     "semantic_hash": ""
   },
   "src/ui/backend.rs": {
-    "mtime": 1798015260.9742458,
-    "seen": 1798018392.3621118,
-    "ast_hash": "784b15ca1426434c5432032d5c2c65c3",
+    "mtime": 1798028706.3809657,
+    "seen": 1798029348.723207,
+    "ast_hash": "7a9382e9156bcd5a25bca6f7528d2d6f",
     "semantic_hash": ""
   },
   "src/ui/mod.rs": {
@@ -210,9 +210,9 @@
     "semantic_hash": ""
   },
   "src/ui/search.rs": {
-    "mtime": 1798026367.493129,
-    "seen": 1798026572.1262014,
-    "ast_hash": "d62f9a91d509f3eef963d98fcd20091f",
+    "mtime": 1798028733.4976149,
+    "seen": 1798029348.7232182,
+    "ast_hash": "29ebc34363bfb3d26b7b00a2c10df0e4",
     "semantic_hash": ""
   },
   "src/ui/settings.rs": {
@@ -228,9 +228,9 @@
     "semantic_hash": ""
   },
   "src/ui/thumbs.rs": {
-    "mtime": 1798015261.014246,
-    "seen": 1798018392.3621297,
-    "ast_hash": "b5480fbc0b2aa2b086b8430f89043e8a",
+    "mtime": 1798029141.0146444,
+    "seen": 1798029348.7232294,
+    "ast_hash": "07618c97242914ae9fd78220c84638ae",
     "semantic_hash": ""
   },
   "tests/live_safebooru.rs": {

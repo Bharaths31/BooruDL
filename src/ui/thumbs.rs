@@ -93,7 +93,11 @@ pub fn decode_preview(bytes: &[u8], blur: bool) -> Option<egui::ColorImage> {
 
 fn decode_within(bytes: &[u8], blur: bool, max_side: u32) -> Option<egui::ColorImage> {
     let image = image::load_from_memory(bytes).ok()?;
-    let mut image = image.thumbnail(max_side, max_side);
+    let mut image = if image.width() > max_side || image.height() > max_side {
+        image.thumbnail(max_side, max_side)
+    } else {
+        image
+    };
     if blur {
         let (w, h) = (image.width(), image.height());
         image = image

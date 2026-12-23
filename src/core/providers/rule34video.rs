@@ -805,4 +805,54 @@ mod tests {
         assert!(post.preview_url.unwrap().ends_with("preview.jpg"));
         assert!(p.fetch_post(1, Some(&url)).await.unwrap().is_none());
     }
+
+    #[tokio::test]
+    async fn missing_tag_page_is_an_empty_search() {
+        let server = MockServer::start().await;
+        Mock::given(path("/tags/no-such-tag/"))
+            .respond_with(ResponseTemplate::new(404).set_body_string("<html>404</html>"))
+            .mount(&server)
+            .await;
+        let p = provider(&server.uri());
+        let posts = p.search(&SearchQuery::new("no_such_tag")).await.unwrap();
+        assert!(posts.is_empty());
+    }
+
+    #[tokio::test]
+    async fn removed_video_page_is_skipped_while_resolving() {
+        let server = MockServer::start().await;
+        Mock::given(path("/video/4794167/thicc-2b-doggy/"))
+            .respond_with(ResponseTemplate::new(404).set_body_string("gone"))
+            .mount(&server)
+            .await;
+        Mock::given(path("/video/4794125/slutty-mommy/"))
+            .respond_with(ResponseTemplate::new(200).set_body_string(VIDEO))
+            .mount(&server)
+            .await;
+        let p = provider(&server.uri());
+        let make = |id, slug| Post {
+            id,
+            md5: String::new(),
+            file_url: format!("{}/video/{id}/{slug}/", server.uri()),
+            preview_url: None,
+            file_ext: "mp4".into(),
+            rating: Rating::Explicit,
+            tags: Vec::new(),
+            artist_tags: Vec::new(),
+            character_tags: Vec::new(),
+            copyright_tags: Vec::new(),
+            width: 0,
+            height: 0,
+            file_size: None,
+            source_site: SITE,
+            source: None,
+        };
+        let mut posts = vec![
+            make(4_794_167, "thicc-2b-doggy"),
+            make(4_794_125, "slutty-mommy"),
+        ];
+        p.resolve_tag_categories(&mut posts).await.unwrap();
+        assert!(posts[0].tags.is_empty(), "the removed video is left alone");
+        assert!(!posts[1].tags.is_empty(), "the rest still resolve");
+    }
 }
