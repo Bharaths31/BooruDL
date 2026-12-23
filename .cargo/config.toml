@@ -1,0 +1,6 @@
+[env]
+# Always compile AWS-LC (rustls' crypto) into the binary. Without this,
+# aws-lc-sys links a system AWS-LC if one is installed (as on CachyOS),
+# and the AppImage would not start on distributions without it.
+AWS_LC_SYS_USE_SYSTEM = "0"
+AWS_LC_SYS_STATIC = "1"

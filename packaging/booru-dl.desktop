@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=BooruDL
+GenericName=Booru Downloader
+Comment=Search, preview and batch-download images from booru sites
+Exec=booru-dl
+Icon=booru-dl
+Terminal=false
+Categories=Network;FileTransfer;
+Keywords=booru;danbooru;gelbooru;download;image;
+StartupWMClass=booru-dl

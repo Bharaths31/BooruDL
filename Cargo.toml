@@ -1,0 +1,61 @@
+[package]
+name = "booru-dl"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+description = "Fast, resilient booru search and batch downloader for Linux"
+publish = false
+
+[lib]
+name = "booru_dl"
+path = "src/lib.rs"
+
+[[bin]]
+name = "booru-dl"
+path = "src/main.rs"
+
+# Phase 4 adds eframe/egui and rfd.
+[dependencies]
+async-trait = "0.1"
+directories = "6"
+md-5 = "0.11"
+quick-xml = "0.43"
+# rustls only: never links OpenSSL.
+reqwest = { version = "0.13", default-features = false, features = [
+    "rustls",
+    "http2",
+    "charset",
+    "gzip",
+    "json",
+    "query",
+    "socks",
+] }
+rusqlite = { version = "0.44", features = ["bundled", "fallible_uint"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "2"
+toml = "1"
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "sync", "time", "fs", "io-util", "net"] }
+tokio-util = "0.7"
+scraper = "0.29"
+eframe = { version = "0.32.3", default-features = false, features = ["glow", "wayland", "x11", "default_fonts"] }
+image = { version = "0.25.9", default-features = false, features = ["jpeg", "png", "gif", "webp"] }
+rfd = { version = "0.17.2", default-features = false, features = ["xdg-portal"] }
+
+[dev-dependencies]
+tempfile = "3"
+tokio = { version = "1", features = ["test-util"] }
+wiremock = "0.6"
+
+[lints.rust]
+unsafe_code = "forbid"
+
+[lints.clippy]
+unwrap_used = "deny"
+expect_used = "deny"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+strip = true

@@ -1,0 +1,9 @@
+#!/bin/sh
+# AppImage entry point: find the mounted AppDir and start the bundled binary.
+# Arguments pass through, so `BooruDL-x86_64.AppImage get safebooru sky`
+# runs the command-line mode.
+HERE="$(dirname "$(readlink -f "$0")")"
+export APPDIR="${APPDIR:-$HERE}"
+export PATH="$APPDIR/usr/bin:$PATH"
+export XDG_DATA_DIRS="$APPDIR/usr/share:${XDG_DATA_DIRS:-/usr/local/share:/usr/share}"
+exec "$APPDIR/usr/bin/booru-dl" "$@"
